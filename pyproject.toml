@@ -27,6 +27,9 @@ dev = [
     "pytest-asyncio>=0.23",
 ]
 
+[dependency-groups]
+dev = ["amplifier-core"]
+
 [project.entry-points."amplifier.modules"]
 tool-m365 = "amplifier_module_tool_m365:mount"
 

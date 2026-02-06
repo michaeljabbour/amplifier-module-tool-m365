@@ -17,7 +17,7 @@ from msgraph.generated.users.item.send_mail.send_mail_post_request_body import (
 )
 from msgraph.generated.users.users_request_builder import UsersRequestBuilder
 
-from amplifier_module_tool_collab_core import (
+from amplifier_collab_core import (
     Channel,
     CollaborationProvider,
     Document,

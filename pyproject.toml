@@ -15,7 +15,7 @@ authors = [
 keywords = ["amplifier", "collaboration", "m365", "microsoft", "teams", "sharepoint", "outlook"]
 
 dependencies = [
-    "amplifier-module-tool-collab-core>=1.0.0",
+    "amplifier-collab-core>=1.0.0",
     "httpx>=0.27.0",
     "azure-identity>=1.15.0",
     "msgraph-sdk>=1.0.0",
